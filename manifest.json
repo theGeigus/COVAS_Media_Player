@@ -1,0 +1,9 @@
+{
+    "guid": "d54195cb-9785-4143-891c-d021d53b9490",
+    "name": "COVAS Media Player",
+    "version": "0.0.1",
+    "author": "Geigus",
+    "repository": "https://github.com/Geigus/COVAS_Media_Player",
+    "description": "A plugin to allow COVAS:Next to play audio files.",
+    "entrypoint": "COVAS_Media_Player.py"
+}
